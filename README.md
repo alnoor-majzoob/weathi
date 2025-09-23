@@ -30,13 +30,6 @@ Weathi provides weather updates for your location and cities you manage, with su
 
 Here’s a preview of **Weathi** in action:  
 
-<p>
-  <video width="200"  controls>
-    <source src="screenshots/record.mp4" type="video/mp4">
-    Your browser does not support the video tag.
-  </video>
-</p>
-
 <p align="center">
   <img src="screenshots/screenshot_1.png" width="200" />
   <img src="screenshots/screenshot_2.png" width="200" />
@@ -59,7 +52,7 @@ Here’s a preview of **Weathi** in action:
   <img src="screenshots/screenshot_11.png" width="200" />
 </p>
 
-
+**🎬 Demo Video:** [Click here to watch](screenshots/record.mp4)
 ---
 
 ## 🏷️ Badges
