@@ -21,7 +21,9 @@ Weathi provides weather updates for your location and cities you manage, with su
 
 - **Flutter** – Cross-platform framework  
 - **Dart** – Core programming language  
-- **Bloc/Cubit** – State management  
+- **Bloc/Cubit** – State management
+- **Hive** - Caching
+- **Dio** - Api call
 - **Weather API** – Provides weather data  
 
 ---
